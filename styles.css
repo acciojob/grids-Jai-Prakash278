@@ -1,21 +1,16 @@
 .container {
     width: 600px;
     max-width: 600px;
-    box-sizing: content-box;
-    padding: 5px;
     border: 5px solid rgb(4, 255, 4);
     background-color: rgb(41, 0, 0);
 }
 
 .row {
     height: 200px;
-    box-sizing: content-box;
-    margin: 0 -5px;
     border: 5px solid rgb(255, 188, 188);
 }
 
 .row > div {
-    box-sizing: border-box;
     border: 2px dotted rgb(38, 38, 43);
 }
 
